@@ -9,6 +9,21 @@ Skilled Flutter developer with experience building high-performance, cross-platf
 
 ---
 
+## Customer Portfolio
+
+Looking for a customer-friendly overview of my mobile apps, with screenshots and download links?
+
+Visit my portfolio site:
+- Portfolio: https://fayedgouda.github.io/portfolio
+
+You'll find:
+- App galleries with images
+- Key features and descriptions
+- Direct links to App Store and Google Play
+- Contact details for demos or support
+
+---
+
 ## 🚀 Skills & Expertise
 
 - **Flutter & Dart** (state management, custom widgets)
